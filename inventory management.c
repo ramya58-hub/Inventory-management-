@@ -1,5 +1,5 @@
 \\ This program is used to manage product inventory by adding, searching, and deleting products 
-   it stores product details such as ID, name, quantity, and price in a file for future use //
+   it stores product details such as ID, name, quantity, and price in a file for future use. //
 
 
 #include <stdio.h>
